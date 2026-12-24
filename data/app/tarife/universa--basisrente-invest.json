@@ -67,7 +67,7 @@
       }
     ]
   },
-  "betaEinmalRate": 0.055,
+  "betaEinmalRate": 0.08,
   "betaRate": 0.075,
   "effectiveCostRIY": 0,
   "fundTER": 0.002,
@@ -76,7 +76,7 @@
   "jahrgang": "2026",
   "kappaMonthly": 2.0,
   "kategorie": "Klassische Versicherer",
-  "quelle": "Muster-Produktinformationsblatt uniVersa AufbauRENTE topinvest Alter (Basisrente), Stand 01.01.2025 (α, Zillmerdauer, β, κ); Fonds-TER 0,20 % iShares Core MSCI World laut Fondsinformation uniVersa; β Einmal unbelegt; Fundstellen im Feld beleg",
+  "quelle": "Muster-Produktinformationsblatt uniVersa AufbauRENTE topinvest Alter (Basisrente), Stand 01.01.2025 (α, Zillmerdauer, β, κ); Fonds-TER 0,20 % iShares Core MSCI World laut Fondsinformation uniVersa; β Einmal 8 % laut demselben Blatt, Seite 2 (Zuzahlungen 2,5 % plus 5,5 %); nicht nachgerechnet; Fundstellen im Feld beleg",
   "rentenfaktor": 0.002556,
   "tarifName": "BasisRente Invest",
   "typischeBruttorendite": 0.06,

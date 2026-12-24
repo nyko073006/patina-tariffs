@@ -1,7 +1,7 @@
 {
   "alphaRate": 0.04,
   "anbieter": "Volkswohl Bund",
-  "betaEinmalRate": 0.02,
+  "betaEinmalRate": 0.06,
   "betaRate": 0.069,
   "effectiveCostRIY": 0,
   "fundTER": 0.016,
@@ -11,7 +11,7 @@
   "jahrgang": "2026",
   "kappaMonthly": 0,
   "kategorie": "Klassische Versicherer",
-  "quelle": "Basisinformationsblatt Fondsgebundene Rentenversicherung (FONDS PUR), Stand 25.03.2026; übrige Werte aus externer Quelle, 07.10.2026. Beleg am 08.11.2026 zurückgenommen: Nachrechnung nur mit fundTER 0 grün, das Blatt nennt die Fondskosten nicht.",
+  "quelle": "Basisinformationsblätter Fondsgebundene Rentenversicherung (FONDS PUR), laufend und Einmalbeitrag, Stand 25.03.2026, Seite 2: α 4 %, β 6,9 %, β Einmal 6 % (2,5 % Einstieg plus 3,5 % Verwaltung), keine Stückkosten; Zuordnung des Tarifnamens unsicher; übrige Werte externe Quelle; kein Beleg",
   "rentenfaktor": 0.002556,
   "tarifName": "Vorsorge Plan FRV",
   "typischeBruttorendite": 0.06,
