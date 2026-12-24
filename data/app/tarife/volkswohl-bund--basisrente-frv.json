@@ -1,18 +1,19 @@
 {
   "alphaRate": 0.04,
   "anbieter": "Volkswohl Bund",
-  "betaEinmalRate": 0.02,
-  "betaRate": 0,
+  "betaEinmalRate": 0.06,
+  "betaRate": 0.069,
   "effectiveCostRIY": 0,
   "fundTER": 0.016,
   "gammaAnnualRate": 0.0028,
   "id": "22222222-0000-0000-0000-000000000017",
   "jahrgang": "2026",
-  "kappaMonthly": 0.575,
+  "kappaMonthly": 0,
   "kategorie": "Klassische Versicherer",
-  "quelle": "β getrennt nach Beitragsart, 07.10.2026",
+  "quelle": "Muster-Produktinformationsblatt VOLKSWOHL BUND Fondsgebundene Rentenversicherung BA (Basisrente), Stand 09.06.2026, Seite 2: α 4 % (je 0,5 % in den Jahren 1 bis 8), β 6,9 %, Zuzahlungen 6 %, keine Stückkosten; übrige Werte externe Quelle; kein Beleg",
   "rentenfaktor": 0.002881,
   "tarifName": "BasisRente FRV",
   "typischeBruttorendite": 0.06,
-  "vehikelTyp": "Schicht 1 — Rürup"
+  "vehikelTyp": "Schicht 1 — Rürup",
+  "zillmerdauerMonate": 96
 }

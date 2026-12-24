@@ -4,12 +4,12 @@
   "beleg": {
     "dokumente": [
       {
-        "abrufdatum": "2026-10-07",
+        "abrufdatum": "2026-12-24",
         "art": "bib-laufend",
-        "sha256": "10f6b6c6cca55636b3e3919c9d3852619553c0a954bc0a4555c012f9cf01eef7",
-        "stand": "10.06.2026 (Garantiestufe 0-49 %, ARH)",
-        "titel": "PrivatRente Genius, Tarif ARH (laufender Beitrag) / ARHE (Einmalbeitrag), Anlageoption in Fonds; Garantievariante 'Beitragsgarantie 0-49 %' (Mindestanlage Sicherungsguthaben 0)",
-        "url": "https://www.wuerttembergische.de/media/produktinformationsblaetter/basis/PRIIP_LPRI018_ARH_Laufzeit13-20_Beitragsgarantie_MindestanlageSG_0.pdf"
+        "sha256": "c21cc26318e1fbbd14dac854b36b803cc468ada4f02c3abd70d77f59789792ce",
+        "stand": "10.06.2026 (BIB_LPRI019_1121)",
+        "titel": "PrivatRente Genius, Tarif ARH (laufender Beitrag), Laufzeit 21 bis 30 Jahre, Anlage vollständig in Fonds",
+        "url": "https://www.wuerttembergische.de/media/produktinformationsblaetter/basis/PRIIP_LPRI019_ARH_Laufzeit21-30_Beitragsgarantie_MindestanlageSG_0.pdf"
       }
     ],
     "felder": {
@@ -20,8 +20,9 @@
       },
       "betaRate": {
         "dokument": 0,
+        "hinweis": "Laufzeit 21 bis 30 Jahre; bis 20 Jahre 4,62 %, über 30 Jahre 6,30 %",
         "seite": 3,
-        "wortlaut": "4,62 % der eingezahlten Anlage"
+        "wortlaut": "6,02 % der eingezahlten Anlage"
       },
       "kappaMonthly": {
         "dokument": 0,
@@ -38,18 +39,19 @@
         },
         "beitrag": 1000,
         "blatt": {
-          "kostenEuro": 2388,
-          "riy": 0.012
+          "kostenEuro": 4595,
+          "riy": 0.01
         },
         "dokument": 0,
         "einmal": false,
-        "hinweis": "Unterkante; laufende Kosten 0,22 % einschließlich Fonds",
-        "jahre": 20,
-        "rendite": 0.0203
+        "hinweis": "Unterkante der Spannen (4.595 - 13.802 EUR, 1,0 - 2,8 %, 2,09 - 4,48 % vor Kosten); laufende Kosten 0,22 % einschließlich Fonds",
+        "jahre": 30,
+        "rendite": 0.0209
       }
     ]
   },
-  "betaRate": 0.0462,
+  "betaEinmalRate": 0.059,
+  "betaRate": 0.0602,
   "effectiveCostRIY": 0.018,
   "fundTER": 0.017,
   "gammaAnnualRate": 0.003,
@@ -57,7 +59,7 @@
   "jahrgang": "2026",
   "kappaMonthly": 1.0,
   "kategorie": "Klassische Versicherer",
-  "quelle": "Basisinformationsblätter Württembergische PrivatRente Genius ARH/ARHE, Garantiestufe 0–49 %, Stand 10.06.2026 (α, β, κ); β Einmal: Nachrechnung des Einmalbeitrag-Blatts nicht bestanden, daher nicht gesetzt; übrige Werte ohne Quelle; Fundstellen im Feld beleg",
+  "quelle": "Basisinformationsblatt Württembergische PrivatRente Genius (Tarif ARH, Laufzeit 21 bis 30 Jahre), Stand 10.06.2026, Seite 3 (α, β 6,02 %, κ); Blätter für andere Laufzeiten: bis 20 Jahre 4,62 %, über 30 Jahre 6,30 %; β Einmal 5,9 % laut Blatt ARHE mit 20 Jahren Haltedauer (4 % Einstieg plus 1,9 % Verwaltung), Nachrechnung dort nicht bestanden; übrige Werte ohne Quelle; Fundstellen im Feld beleg",
   "rentenfaktor": 0.0028,
   "tarifName": "Genius FlexRente",
   "typischeBruttorendite": 0.06,

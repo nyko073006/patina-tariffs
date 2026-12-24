@@ -100,7 +100,7 @@ Bundle fürs Web-Frontend. Nicht verwechseln.
 ### Beleg je Tarif
 
 Tarife, deren Kosten aus dem Basisinformationsblatt (bzw. Muster-PIB bei
-Basisrenten) stammen, tragen ein Feld `beleg`:
+Basisrenten) stammen und die Nachrechnung bestehen, tragen ein Feld `beleg`:
 
 - `dokumente`: Blatt mit Art, Stand, Adresse, Abrufdatum und SHA-256. Das PDF
   selbst liegt nicht im Repo.
@@ -114,8 +114,10 @@ abweicht (Euro 15 %, RIY 0,15 Prozentpunkte). Die CI führt es in `validate.yml`
 bei jedem Pull Request aus und in `ios-bundle.yml` vor dem Commit von
 `tariffs.json`. `build-ios.mjs` prüft die Form des Felds und
 lässt es aus `tariffs.json` heraus; die App liest stattdessen `belegteFelder`
-und `belegStand` (unten). Ein Wert kommt nur mit bestandener Nachrechnung in
-den Tarif.
+und `belegStand` (unten). Einen `beleg` bekommt ein Wert nur mit bestandener
+Nachrechnung. Ein Wert aus einem gelesenen Blatt ohne bestandene Nachrechnung
+steht mit Blatt, Stand und Seite in `quelle` und gilt in der App als nicht
+belegt.
 
 `beleg.vereinfachungen` (optional) hält bewusste Vereinfachungen fest, etwa
 Mittelwert statt Staffel oder Spanne statt Einzelwert: eine nicht leere Liste
@@ -126,8 +128,8 @@ nicht leerer Texte, nur für Prüfer. Sie bleibt wie der übrige Beleg aus
 erste Stufe beginnt bei Jahr 1, `abJahr` steigt streng, `rate` ist ein Anteil
 zwischen 0 und 0,25. Im Vertragsjahr j gilt der Satz der letzten Stufe mit
 `abJahr` ≤ j, und zwar nur für laufende Beiträge; ein Einmalbeitrag trägt
-weiter `betaEinmalRate`. `betaRate` bleibt Pflicht und ist der
-Mittelwert-Fallback für ältere App-Stände, die die Staffel ignorieren. Der
+weiter `betaEinmalRate`. `betaRate` bleibt Pflicht und ist der Mittelwert über
+35 Jahre für ältere App-Stände, die die Staffel ignorieren. Der
 Build bricht ab, wenn `betaRate` außerhalb von kleinstem und größtem
 Stufensatz liegt. Die Nachrechnung nutzt die Staffel ebenso.
 
