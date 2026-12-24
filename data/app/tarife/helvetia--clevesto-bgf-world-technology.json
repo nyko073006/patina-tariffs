@@ -1,8 +1,18 @@
 {
   "alphaRate": 0.025,
   "anbieter": "Helvetia",
-  "betaEinmalRate": 0.03,
-  "betaRate": 0,
+  "betaEinmalRate": 0.07,
+  "betaRate": 0.128,
+  "betaStaffel": [
+    {
+      "abJahr": 1,
+      "rate": 0.194
+    },
+    {
+      "abJahr": 10,
+      "rate": 0.105
+    }
+  ],
   "effectiveCostRIY": 0,
   "fundTER": 0.021,
   "gammaAnnualRate": 0.0084,
@@ -10,7 +20,7 @@
   "jahrgang": "2026",
   "kappaMonthly": 3,
   "kategorie": "Sektor- & Top-Fonds",
-  "quelle": "β getrennt nach Beitragsart, 07.10.2026",
+  "quelle": "Mantel wie Helvetia CleVesto Allcase (Basisinformationsblätter Tarif FWL/P, Stand 01.09.2026: β 19,4 % in den Jahren 1 bis 9, ab Jahr 10 10,5 %, β Einmal 7 %, κ 3 EUR im Monat); übrige Werte externe Quelle; kein Beleg",
   "rentenfaktor": 0.002652,
   "tarifName": "CleVesto + BGF World Technology",
   "typischeBruttorendite": 0.13,
