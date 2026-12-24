@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T10:37:39Z",
+  "updatedAt": "2026-12-24T14:59:40Z",
   "tarife": [
     {
       "alphaRate": 0.025,
@@ -875,7 +875,7 @@
       "jahrgang": "2026",
       "kappaMonthly": 0,
       "kategorie": "Klassische Versicherer",
-      "quelle": "Basisinformationsblätter SIGNAL IDUNA Pur Invest (laufend und Einmalbeitrag), Stand 30.09.2026, Seite 3: β 8,5 % in den Jahren 1 bis 10, ab Jahr 11 6,5 % (30 Jahre Laufzeit; das Blatt für 20 Jahre nennt anfangs 7,5 %), β Einmal 5,6 % (2,5 % Einstieg plus 3,1 % Verwaltung); Zuordnung des Tarifnamens unsicher; übrige Werte externe Quelle; kein Beleg",
+      "quelle": "Basisinformationsblätter SIGNAL IDUNA Pur Invest (laufend und Einmalbeitrag), Stand 30.09.2026, Seite 3: β 8,5 % in den Jahren 1 bis 10, ab Jahr 11 6,5 % (30 Jahre Laufzeit; das Blatt für 20 Jahre nennt anfangs 7,5 %), β Einmal 5,6 % (2,5 % Einstieg plus 3,1 % Verwaltung); übrige Werte externe Quelle; kein Beleg",
       "rentenfaktor": 0.002369,
       "tarifName": "SI Wachstum",
       "typischeBruttorendite": 0.055,
@@ -1143,7 +1143,7 @@
       "jahrgang": "2026",
       "kappaMonthly": 0,
       "kategorie": "Klassische Versicherer",
-      "quelle": "Basisinformationsblätter Fondsgebundene Rentenversicherung (FONDS PUR), laufend und Einmalbeitrag, Stand 25.03.2026, Seite 2: α 4 %, β 6,9 %, β Einmal 6 % (2,5 % Einstieg plus 3,5 % Verwaltung), keine Stückkosten; Zuordnung des Tarifnamens unsicher; übrige Werte externe Quelle; kein Beleg",
+      "quelle": "Basisinformationsblätter Fondsgebundene Rentenversicherung (FONDS PUR), laufend und Einmalbeitrag, Stand 25.03.2026, Seite 2: α 4 %, β 6,9 %, β Einmal 6 % (2,5 % Einstieg plus 3,5 % Verwaltung), keine Stückkosten; übrige Werte externe Quelle; kein Beleg",
       "rentenfaktor": 0.002556,
       "tarifName": "Vorsorge Plan FRV",
       "typischeBruttorendite": 0.06,
