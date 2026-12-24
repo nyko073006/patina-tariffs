@@ -50,7 +50,7 @@
       }
     ]
   },
-  "betaEinmalRate": 0.07,
+  "betaEinmalRate": 0.095,
   "betaRate": 0.07,
   "effectiveCostRIY": 0,
   "fundTER": 0.014,
@@ -59,7 +59,7 @@
   "jahrgang": "2026",
   "kappaMonthly": 0.0,
   "kategorie": "Klassische Versicherer",
-  "quelle": "Muster-Produktinformationsblatt NÜRNBERGER Fondsgebundene Basisrente, Stand 01.01.2025 (α, β, κ); β Einmal und übrige Werte unbelegt; Fundstellen im Feld beleg",
+  "quelle": "Muster-Produktinformationsblatt NÜRNBERGER Fondsgebundene Basisrente, Stand 01.01.2025 (α, β, κ belegt, Fundstellen im Feld beleg); β Einmal 9,5 % laut demselben Blatt, Seite 2 (Zuzahlungen 2,5 % plus 7 %); nicht nachgerechnet; übrige Werte unbelegt",
   "rentenfaktor": 0.002413,
   "tarifName": "BasisRente Invest",
   "typischeBruttorendite": 0.06,
