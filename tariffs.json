@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T14:59:40Z",
+  "updatedAt": "2026-12-24T19:58:26Z",
   "tarife": [
     {
       "alphaRate": 0.025,
@@ -794,7 +794,7 @@
     {
       "alphaRate": 0.025,
       "anbieter": "Nürnberger",
-      "betaEinmalRate": 0.07,
+      "betaEinmalRate": 0.095,
       "betaRate": 0.07,
       "effectiveCostRIY": 0,
       "fundTER": 0.014,
@@ -803,7 +803,7 @@
       "jahrgang": "2026",
       "kappaMonthly": 0,
       "kategorie": "Klassische Versicherer",
-      "quelle": "Muster-Produktinformationsblatt NÜRNBERGER Fondsgebundene Basisrente, Stand 01.01.2025 (α, β, κ); β Einmal und übrige Werte unbelegt; Fundstellen im Feld beleg",
+      "quelle": "Muster-Produktinformationsblatt NÜRNBERGER Fondsgebundene Basisrente, Stand 01.01.2025 (α, β, κ belegt, Fundstellen im Feld beleg); β Einmal 9,5 % laut demselben Blatt, Seite 2 (Zuzahlungen 2,5 % plus 7 %); nicht nachgerechnet; übrige Werte unbelegt",
       "rentenfaktor": 0.002413,
       "tarifName": "BasisRente Invest",
       "typischeBruttorendite": 0.06,
@@ -818,17 +818,17 @@
     {
       "alphaRate": 0.025,
       "anbieter": "Nürnberger",
-      "betaEinmalRate": 0.0425,
-      "betaRate": 0,
+      "betaEinmalRate": 0.078,
+      "betaRate": 0.089,
       "effectiveCostRIY": 0,
       "fundTER": 0.014,
       "gammaAnnualRate": 0.001,
       "gammaBeitragsfrei": 0.004,
       "id": "11111111-0000-0000-0000-000000000015",
       "jahrgang": "2026",
-      "kappaMonthly": 0.6792,
+      "kappaMonthly": 0,
       "kategorie": "Klassische Versicherer",
-      "quelle": "externe Quelle; β getrennt nach Beitragsart, 07.10.2026",
+      "quelle": "Basisinformationsblätter NÜRNBERGER Tarif NFX(P)3330 (laufend und Einmalbeitrag), Stand 01.12.2026, Seite 3: β 8,9 %, β Einmal 7,8 % (2,5 % Einstieg plus 5,3 % Verwaltung), keine Stückkosten; Zuordnung des Tarifnamens unsicher; übrige Werte externe Quelle; kein Beleg",
       "rentenfaktor": 0.002705,
       "tarifName": "FondsRente",
       "typischeBruttorendite": 0.06,
