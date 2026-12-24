@@ -1,17 +1,27 @@
 {
   "alphaRate": 0.025,
   "anbieter": "Condor",
-  "betaEinmalRate": 0.02,
-  "betaRate": 0.005,
+  "betaEinmalRate": 0.055,
+  "betaRate": 0.0618,
+  "betaStaffel": [
+    {
+      "abJahr": 1,
+      "rate": 0.11
+    },
+    {
+      "abJahr": 11,
+      "rate": 0.0425
+    }
+  ],
   "effectiveCostRIY": 0,
   "fundTER": 0.015,
   "gammaAnnualRate": 0.00396,
   "gammaBeitragsfrei": 0.00396,
   "id": "11111111-0000-0000-0000-000000000034",
   "jahrgang": "2026",
-  "kappaMonthly": 0.9167,
+  "kappaMonthly": 0,
   "kategorie": "Klassische Versicherer",
-  "quelle": "externe Quelle; β getrennt nach Beitragsart, 07.10.2026",
+  "quelle": "Basisinformationsblätter Condor Congenial privat (laufend und Einmalbeitrag), Stand 24.10.2026, Seite 2: β 11 % in den Jahren 1 bis 10, ab Jahr 11 4,25 %; β Einmal 5,5 %; γ 0,033 % im Monat (Mindestbetrag 2 EUR im Monat nicht abgebildet); keine Stückkosten; übrige Werte externe Quelle; kein Beleg",
   "rentenfaktor": 0.001736,
   "tarifName": "Condor FondsRente",
   "typischeBruttorendite": 0.06,
